@@ -7,12 +7,28 @@ a global B2B SaaS sales pipeline covering
 11,750 deals across 5 tables and 4 regions.
 
 ## Dataset
+
+### Source
 Enterprise Sales Pipeline Challenge #35
-- FactDeal (11,750 rows)
-- FactActivities (117,500 rows)
-- DimCompany (1,000 rows)
-- DimSalesRep (55 rows)
-- DimDate (1,826 rows)
+FP20 Analytics · ZoomCharts February 2026
+
+Download original dataset:
+https://zoomcharts.com/en/microsoft-power-bi-custom-visuals/challenges/fp20-analytics-february-2026
+
+### Included Files (smaller tables)
+data/raw/DimCompany.csv (1,000 rows)
+data/raw/DimSalesRep.csv (55 rows)
+data/raw/DimDate.csv (1,826 rows)
+
+### Large Files (download from source)
+FactDeal.csv (11,750 rows) → download above
+FactActivities.csv (117,500 rows) → download above
+
+## Data Model
+
+![Data Model](screenshots/Data_model.png)
+
+### Relationships
 
 ## Dashboard Pages
 
