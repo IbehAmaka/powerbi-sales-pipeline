@@ -1,3 +1,4 @@
 *.pbix.bak
 .env
-__pycache__/
+data/raw/FactDeal.csv
+data/raw/FactActivities.csv
