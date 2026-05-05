@@ -249,4 +249,8 @@ github.com/IbehAmaka/AI-powered-sales-pipeline-intelligence-system
 
 
 Built by: Amaka Ibeh
-GitHub: github.com/IbehAmaka
+---
+**Part of:** [Data Analytics Portfolio](https://github.com/IbehAmaka) by Amaka Ibeh  
+**Companion project:** The AI narrative and automation pipeline for this dashboard lives here:  
+→ [AI-Powered Sales Pipeline Intelligence System](https://github.com/IbehAmaka/AI-powered-sales-pipeline-intelligence-system)  
+**Other projects:** [Starbucks Climate Risk](https://github.com/IbehAmaka/starbucks-climate-risk-analysis) · [German Banking SQL](https://github.com/IbehAmaka/german-banking-sql-analysis)
